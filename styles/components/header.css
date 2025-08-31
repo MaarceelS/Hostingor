@@ -1,0 +1,27 @@
+header{
+    background: var(--gradient-blue);
+    display: flex;
+    justify-content: space-between;
+    color: var(--white);
+    padding: 3em 5em;
+}
+
+.header__logo{
+    
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+.header__logo-text{
+    font-weight: 600;
+    font-size: 23.2px;
+    text-decoration: none;
+    color: var(--white);
+}
+
+.header__nav{
+    font-weight: 600;
+    display: flex;
+    gap: 46px;
+    align-items: center;
+}

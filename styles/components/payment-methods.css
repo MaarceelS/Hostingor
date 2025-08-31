@@ -1,0 +1,25 @@
+.payments{
+    padding: 2em 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.payment-title{
+    font-size: 20px;
+    color: var(--dark-blue-black);
+    font-weight: 600;
+    line-height: 39px;
+    padding: 1em 0;
+}
+
+.payment-ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.payment-li{
+    display: flex;
+    gap: 40px;
+    padding: 1em 0;
+}

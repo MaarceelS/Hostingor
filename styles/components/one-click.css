@@ -1,0 +1,31 @@
+.one_click {
+	display: flex;
+	align-items: center;
+	background: url('../../assets/background/wave-bg.svg'), var(--gradient-blue);
+	padding: 2em 5em;
+}
+
+.one_click-container {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	width: 50%;
+}
+
+.one_click-title {
+	font-size: 32px;
+	font-weight: 700;
+	color: var(--white);
+	width: 70%;
+}
+
+.one_click-paragraph {
+	color: var(--white);
+	line-height: 30px;
+}
+
+.one_click img {
+	max-width: 16em    ;
+	width: 50%;
+	margin: auto;
+}

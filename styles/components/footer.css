@@ -1,0 +1,29 @@
+.footer{
+    background: var(--gradient-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.footer-title{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 52px;
+    color: var(--white);
+    padding: 2em 0;
+    margin-right: 5em;
+
+}
+
+.footer-buttom{
+    text-decoration: none;
+    padding: 1em 3em;
+    background-color: var(--orange);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--white);
+    border-radius: 10px;
+
+
+}

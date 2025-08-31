@@ -1,0 +1,36 @@
+.guarantee{
+    background-color: var(--off-gray);
+    display: flex;
+    align-items: center;
+    margin: auto;
+    justify-content: center;
+    gap: 80px;
+    padding: 2em 0;
+}
+
+.guarantee__container{
+    width: 50%;
+}
+
+.guarantee-title{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 52px;
+    color: var(--black1);
+}
+
+.guarantee-paragraph{
+    line-height: 30px;
+    color: var(--dark-blue-black);
+    margin: 1em 0 3em 0;
+}
+
+.guarantee-buttom{
+    text-decoration: none;
+    background-color: var(--orange);
+    color: var(--white);
+    text-transform: uppercase;
+    padding: 1em 3em;
+    border-radius: 10px;
+    font-weight: 700;
+}

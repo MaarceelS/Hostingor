@@ -1,0 +1,40 @@
+@import url(components/datacenter.css);
+@import url(components/faq.css);
+@import url(components/footer.css);
+@import url(components/guarantee.css);
+@import url(components/header.css);
+@import url(components/intro.css);
+@import url(components/one-click.css);
+@import url(components/payment-methods.css);
+@import url(components/pricing.css);
+@import url(components/problems.css);
+@import url(components/security.css);
+@import url(components/services.css);
+
+:root{
+    --gradient-blue: linear-gradient(270deg, #2A77F7 0%, #1243AA 101.25%);
+    --orange: #EF7F3C;
+    --beige: #FDF3ED;
+    --white: #fff;
+    --off-white: #FCFCFC;
+    --black1: #111111;
+    --black: #000;
+    --gray: #F2F5FF;
+    --off-gray: #F2F5FF;
+    --dark-gray: #A3A3A3;
+    --dark-blue: #002348;
+    --dark-blue-black: #2B324C;
+    --blue-pricing-common: #0D2476;
+    --blue-pricing-featured: #1D4294;
+    --gray-border-faq: #DCDCDC;
+    --font-primary: 'Montserrat';
+    --font-secondary: 'Source Sans 3';
+    --font-third: 'Poppins'
+
+}
+
+body{
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 400;
+}
